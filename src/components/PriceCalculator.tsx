@@ -363,17 +363,31 @@ const PriceCalculator = ({
     setIsLoading(true);
     
     try {
+      // Record which cars matched the customer's filters so the owner sees real data
+      const matchedCars = carsWithPrices.slice(0, 6).map(c => `${c.brand} ${c.name}`);
+      const matchedCount = carsWithPrices.length;
+      let carNameText = 'Checking availability';
+      if (matchedCount === 1) carNameText = matchedCars[0];
+      else if (matchedCount > 1) {
+        carNameText = matchedCars.join(', ');
+        if (matchedCount > 6) carNameText += ` +${matchedCount - 6} more`;
+        if (carNameText.length > 200) carNameText = carNameText.slice(0, 197) + '...';
+      }
+      const minEstimatedPrice = carsWithPrices.length
+        ? Math.round(Math.min(...carsWithPrices.map(c => c.totalPrice)))
+        : 0;
+
       // Save enquiry to database
       await supabase.from('booking_enquiries').insert({
         customer_name: customerName.trim(),
         customer_phone: customerPhone.trim(),
         pickup_date: `${pickupDate}T${pickupTime}:00`,
         drop_date: `${dropDate}T${dropTime}:00`,
-        pickup_location: pickupLocation || null,
-        car_name: 'Checking availability',
+        pickup_location: pickupLocation || 'All over Bangalore',
+        car_name: carNameText,
         total_days: calculation.fullDays,
         total_hours: calculation.extraHours,
-        estimated_price: 0,
+        estimated_price: minEstimatedPrice,
         status: 'pending',
       } as any);
 
