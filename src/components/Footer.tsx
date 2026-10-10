@@ -49,7 +49,7 @@ const Footer = () => {
             <h4 className="font-heading font-bold text-lg mb-5">Follow Us</h4>
             <div className="flex flex-col gap-4">
               <a
-                href="https://www.instagram.com/car._.rental._.bengaluru?igsh=MTFpZXBjdGE0am5tbg=="
+                href="https://instagram.com/car_rental_bengaluru?obrf=MW53OXQza21ocXY5aQ%3D%3D"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-3 text-primary-foreground/80 hover:text-pink-400 transition-colors group"
