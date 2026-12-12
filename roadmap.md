@@ -1,7 +1,9 @@
 # Task Roadmap
 
 ## Open
-- None.
+- Build a Bangalore car-rental FAQ page with verified booking details and add it to site navigation/sitemap.
+- Correct local-business structured data to use only verified business facts; add confirmed address when provided.
+- Submit the live sitemap/page through the existing Google Search Console property after the updated page is public.
 
 ## Done
 1. **Missing enquiries diagnosed (2026-10-10)** — Data was never lost: 650 enquiries stored, 42 in last 30 days. They showed as "Checking availability" / ₹0 because the check-availability form saved no car info. Fixed: the form now stores the cars the customer was viewing and an estimated price.

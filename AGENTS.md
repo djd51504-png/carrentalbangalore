@@ -1,0 +1,1 @@
+- Keep FAQ content in a dedicated public route and expose it in navigation and the sitemap, because crawlers and visitors need a stable, discoverable URL.
