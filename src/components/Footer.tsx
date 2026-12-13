@@ -100,6 +100,12 @@ const Footer = () => {
                 Bangalore to Coorg road trip guide
               </a>.
             </p>
+            <p className="text-primary-foreground/70 text-sm mb-4">
+              Find answers about booking, pickup areas and rental terms in our{" "}
+              <a href="/faq" className="text-electric-light underline-offset-4 hover:underline">
+                Bangalore car rental FAQs
+              </a>.
+            </p>
             <a
               href={buildWhatsAppLink("Hi Vikas, I want to book a car from Car Rental Bengaluru.")}
               target="_blank"

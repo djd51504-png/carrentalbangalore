@@ -10,15 +10,14 @@ interface SitemapEntry {
   priority?: string;
 }
 
-const today = new Date().toISOString().split("T")[0];
-
 const entries: SitemapEntry[] = [
   { path: "/", changefreq: "weekly", priority: "1.0" },
   { path: "/cars", changefreq: "weekly", priority: "0.9" },
   { path: "/pricing", changefreq: "monthly", priority: "0.8" },
   { path: "/terms", changefreq: "yearly", priority: "0.4" },
   { path: "/contact", changefreq: "monthly", priority: "0.7" },
-  { path: "/booking/terms", changefreq: "yearly", priority: "0.3" },
+  { path: "/faq", changefreq: "monthly", priority: "0.8" },
+  { path: "/blog/bangalore-to-coorg-road-trip", changefreq: "monthly", priority: "0.6" },
 ];
 
 function generateSitemap(entries: SitemapEntry[]) {
@@ -26,7 +25,6 @@ function generateSitemap(entries: SitemapEntry[]) {
     [
       `  <url>`,
       `    <loc>${BASE_URL}${e.path}</loc>`,
-      `    <lastmod>${today}</lastmod>`,
       e.changefreq ? `    <changefreq>${e.changefreq}</changefreq>` : null,
       e.priority ? `    <priority>${e.priority}</priority>` : null,
       `  </url>`,
