@@ -1,6 +1,7 @@
 # Task Roadmap
 
 ## Open
+- Refresh the full customer-facing website with a cohesive visual system and coordinated variations for car cards.
 - Diagnose and repair why new enquiries are not visible in the admin panel; verify recent entries appear there.
 - Remove pickup-area choice, filtering, neighborhood names, and branch-map content throughout the website; state Bangalore-wide availability.
 - Refresh the listed fleet/photos only after the owner confirms the actual added vehicles and provides real photos.
